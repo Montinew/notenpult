@@ -1,0 +1,85 @@
+# Changelog / Änderungen
+
+**[English](#english) · [Deutsch](#deutsch)**
+
+---
+
+<a id="english"></a>
+## English
+
+### 1.0.0 – December 2026
+
+First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and Intel).
+
+**Scores and library**
+- Displays MusicXML (`.musicxml`, `.mxl`, `.xml`) directly, MuseScore files (`.mscz`) via an installed MuseScore 4, MuseScore Studio or MuseScore 3 (found automatically, or chosen by hand)
+- Library as a folder tree: subfolders of the score folder become categories; search field
+- Score folder defaults to Documents/Notenpult and can be changed
+- Import by drag and drop or "File …" (copied into the score folder)
+- Double-clicking `.mscz`, `.mxl` or `.musicxml` files opens them in Notenpult
+- Included example pieces in three levels (easy, intermediate, advanced): public-domain works, own arrangements, CC0
+
+**Following and page turning**
+- Follows your playing on a USB-MIDI digital piano and turns the page at the last or the second-to-last line
+- Choice of hand: both hands, right, left, both + accompaniment, accompaniment only
+- Detection: loose (1 note), medium (half), strict (all notes; never skips by itself, remembers notes of a hand that runs ahead)
+- Click in the score to jump; arrow keys, Page Up/Down, Space; left piano pedal turns the page
+
+**Playback**
+- Plays from the marker through the digital piano (MIDI) or the computer's speakers
+- Follows the score's dynamics, hairpins, accents, articulation, tempo marks, ritardando/accelerando, fermatas and pedal
+- Tempo slider (remembered per piece); play everything, both hands, one hand or the accompaniment only
+
+**Keyboard and fingerings**
+- On-screen keyboard showing the notes at the marker, coloured by hand, and the keys you press
+- Printed fingerings plus automatically suggested fingerings for notes without one
+
+**Other**
+- Test keyboard: use the computer keyboard as a piano (by physical key position, works with QWERTZ and QWERTY)
+- German and English user interface: German on German-language systems, English otherwise; switchable in the help ("Deutsch" / "English")
+- Help shows the version number and links to the third-party licenses and the log folder
+- Compact toolbar: in a narrow window, Hand, Detect, Page turn, Playback and Sound move into a ⚙ settings menu
+- Full screen with the ⛶ button or F11
+- Optional log of key presses and following decisions for troubleshooting
+- Works fully offline; sends no data
+
+---
+
+<a id="deutsch"></a>
+## Deutsch
+
+### 1.0.0 – Dezember 2026
+
+Erste öffentliche Version für Windows 10/11 (x64) und macOS 12+ (Apple Silicon und Intel).
+
+**Noten und Bibliothek**
+- Zeigt MusicXML (`.musicxml`, `.mxl`, `.xml`) direkt an, MuseScore-Dateien (`.mscz`) über ein installiertes MuseScore 4, MuseScore Studio oder MuseScore 3 (wird automatisch gefunden oder von Hand gewählt)
+- Bibliothek als Ordnerbaum: Unterordner des Notenordners werden zu Kategorien; Suchfeld
+- Notenordner standardmäßig Dokumente/Notenpult, änderbar
+- Import per Drag & Drop oder „Datei …“ (wird in den Notenordner kopiert)
+- Doppelklick auf `.mscz`-, `.mxl`- oder `.musicxml`-Dateien öffnet sie in Notenpult
+- Mitgelieferte Beispielstücke in drei Stufen (leicht, mittel, fortgeschritten): gemeinfreie Werke, eigene Sätze, CC0
+
+**Mitverfolgen und Umblättern**
+- Verfolgt das Spiel auf einem USB-MIDI-E-Piano mit und blättert bei der letzten oder vorletzten Zeile um
+- Auswahl der Hand: beide Hände, rechts, links, beide + Begleitung, nur Begleitung
+- Erkennen: locker (1 Ton), mittel (Hälfte), streng (alle Töne; springt nie von selbst weiter, merkt Töne einer vorauseilenden Hand vor)
+- Klick in die Noten springt dorthin; Pfeiltasten, Bild↑/↓, Leertaste; linkes Pedal blättert um
+
+**Vorspielen**
+- Spielt ab der Markierung über das E-Piano (MIDI) oder die Lautsprecher des Computers
+- Berücksichtigt Dynamik, Gabeln, Akzente, Artikulation, Tempoangaben, ritardando/accelerando, Fermaten und Pedal aus den Noten
+- Tempo-Regler (pro Stück gemerkt); alles, beide Hände, eine Hand oder nur die Begleitung vorspielen
+
+**Klaviatur und Fingersätze**
+- Klaviatur mit den Tönen an der Markierung, farbig nach Hand, und den gerade gedrückten Tasten
+- Gedruckte Fingersätze und automatisch abgeleitete Vorschläge für Töne ohne Fingersatz
+
+**Sonstiges**
+- Testtastatur: Computertastatur als Klavier (nach Lage der Tasten, für QWERTZ und QWERTY)
+- Oberfläche auf Deutsch und Englisch: Deutsch bei deutschem System, sonst Englisch; umschaltbar in der Hilfe („Deutsch“ / „English“)
+- Hilfe zeigt die Versionsnummer und Links zu den Drittanbieter-Lizenzen und zum Log-Ordner
+- Kompakte Werkzeugleiste: Bei schmalem Fenster wandern Hand, Erkennen, Blättern, Vorspielen und Klang in ein Einstellungsmenü hinter ⚙
+- Vollbild per ⛶-Knopf oder F11
+- Optionales Log der Tastendrücke und Entscheidungen des Mitverfolgens zur Fehlersuche
+- Funktioniert vollständig offline, sendet keine Daten
