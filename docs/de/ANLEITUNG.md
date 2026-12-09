@@ -95,7 +95,8 @@ In der Leiste oben, von links nach rechts:
 | Titel, Takt | das geöffnete Stück und der aktuelle Takt |
 | **Hand** | welche Hand (oder Stimme) du selbst spielst |
 | **Erkennen** | wie genau ein Akkord getroffen sein muss: locker, mittel, streng |
-| **Blättern** | bei der letzten oder vorletzten Zeile umblättern |
+| **Blättern** | Halbseite, bei der letzten oder bei der vorletzten Zeile umblättern |
+| **Fingersatz** | gedruckte Fingersätze anzeigen oder ausblenden |
 | **Folgen** | Mitverfolgen ein/aus |
 | **▶**, Tempo-Regler, **Vorspielen**, **Klang** | Wiedergabe starten/stoppen, Grundtempo, was erklingt, wo es erklingt |
 | **−** / **+** | Noten kleiner / größer |
@@ -108,7 +109,7 @@ In der Leiste oben, von links nach rechts:
 
 Unten in der Fußzeile siehst du unter **Gespielt:** die zuletzt gespielten Töne, rechts eine Statuszeile (zum Beispiel Tempo, Lautstärke und Pedal während des Vorspielens) und das Häkchen **Log** für die Fehlersuche.
 
-**Schmales Fenster:** Ist das Fenster zu schmal für die ganze Werkzeugleiste, wandern die Einstellungen **Hand**, **Erkennen**, **Blättern**, **Vorspielen** und **Klang** in ein Menü hinter dem Knopf **⚙** (Tooltip „Einstellungen“). Ein Klick auf **⚙** öffnet es. Im breiten Fenster oder im Vollbild stehen sie wieder direkt in der Leiste.
+**Schmales Fenster:** Ist das Fenster zu schmal für die ganze Werkzeugleiste, wandern die Einstellungen **Hand**, **Erkennen**, **Blättern**, **Fingersatz**, **Vorspielen** und **Klang** in ein Menü hinter dem Knopf **⚙** (Tooltip „Einstellungen“). Ein Klick auf **⚙** öffnet es. Im breiten Fenster oder im Vollbild stehen sie wieder direkt in der Leiste.
 
 ---
 
@@ -212,7 +213,7 @@ Unten in der Bibliothek steht, ob MuseScore gefunden wurde. Notenpult sucht es a
 
 ### Einstellungen
 
-Die Einstellungen stehen oben in der Leiste. Bei schmalem Fenster findest du **Hand**, **Erkennen**, **Blättern**, **Vorspielen** und **Klang** stattdessen im Menü hinter **⚙**.
+Die Einstellungen stehen oben in der Leiste. Bei schmalem Fenster findest du **Hand**, **Erkennen**, **Blättern**, **Fingersatz**, **Vorspielen** und **Klang** stattdessen im Menü hinter **⚙**.
 
 **Hand** – was du selbst spielst. Die Markierung wartet nur auf diese Töne:
 
@@ -227,7 +228,12 @@ Was es im Stück nicht gibt, ist ausgegraut.
 - **mittel (Hälfte):** die Hälfte der Töne genügt.
 - **streng (alle):** Die Markierung wartet immer, bis alle Töne an ihrer Stelle gespielt sind, und springt nie von selbst weiter. Spielt eine Hand voraus, merkt sich Notenpult deren Töne schon vor. Ein wiederholter Anschlag desselben Tons zählt nicht doppelt.
 
-**Blättern** – „bei letzter Zeile“ oder „bei vorletzter Zeile“ (eine Zeile früher, wenn du gern vorausliest).
+**Blättern** – drei Möglichkeiten:
+- **Halbseite** (Standard): Erreichst du die letzte sichtbare Zeile, bleibt sie stehen. Oben, über den Zeilen, die du schon gespielt hast, erscheinen die folgenden Zeilen, abgetrennt durch eine blaue Linie. So kannst du vorauslesen, ohne dass etwas springt. Kommt die Markierung oben an, rückt die Seite unmerklich nach. Passt über der aktuellen Zeile keine ganze Zeile, blättert Notenpult wie bei „bei letzter Zeile“. Ein Klick auf die eingeblendeten Zeilen blendet sie aus.
+- **bei letzter Zeile**: Sobald du die letzte sichtbare Zeile anfängst, rückt sie nach oben.
+- **bei vorletzter Zeile**: dasselbe eine Zeile früher. Der Unterschied zeigt sich erst, wenn mindestens drei Notenzeilen auf den Bildschirm passen.
+
+**Fingersatz** – gedruckte Fingersätze in den Noten anzeigen oder ausblenden. Die Klaviatur (🎹) zeigt die Finger weiterhin.
 
 **Folgen** – ausgeschaltet bleibt die Markierung stehen, und du blätterst von Hand.
 
@@ -352,7 +358,7 @@ Auf einer deutschen Tastatur (QWERTZ):
 
 ### Es wird zu früh oder zu spät umgeblättert
 
-- **Blättern** auf „bei vorletzter Zeile“ stellen, wenn du früher umgeblättert werden möchtest.
+- **Blättern** auf „Halbseite“ stellen (Standard): Dann siehst du schon in der letzten Zeile, wie es weitergeht.
 - Mit **−** / **+** die Notengröße ändern, damit mehr oder weniger Zeilen auf den Bildschirm passen.
 
 ### Ein Stück sieht falsch aus oder lässt sich nicht öffnen

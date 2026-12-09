@@ -20,7 +20,8 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 - Included example pieces in three levels (easy, intermediate, advanced): public-domain works, own arrangements, CC0
 
 **Following and page turning**
-- Follows your playing on a USB-MIDI digital piano and turns the page at the last or the second-to-last line
+- Follows your playing on a USB-MIDI digital piano and turns the page: half-page turns (the next lines appear above the ones already played) or at the last / second-to-last line
+- Printed fingerings can be hidden
 - Choice of hand: both hands, right, left, both + accompaniment, accompaniment only
 - Detection: loose (1 note), medium (half), strict (all notes; never skips by itself, remembers notes of a hand that runs ahead)
 - Click in the score to jump; arrow keys, Page Up/Down, Space; left piano pedal turns the page
@@ -61,7 +62,8 @@ Erste öffentliche Version für Windows 10/11 (x64) und macOS 12+ (Apple Silicon
 - Mitgelieferte Beispielstücke in drei Stufen (leicht, mittel, fortgeschritten): gemeinfreie Werke, eigene Sätze, CC0
 
 **Mitverfolgen und Umblättern**
-- Verfolgt das Spiel auf einem USB-MIDI-E-Piano mit und blättert bei der letzten oder vorletzten Zeile um
+- Verfolgt das Spiel auf einem USB-MIDI-E-Piano mit und blättert um: als Halbseite (die nächsten Zeilen erscheinen über den schon gespielten) oder bei der letzten / vorletzten Zeile
+- Gedruckte Fingersätze lassen sich ausblenden
 - Auswahl der Hand: beide Hände, rechts, links, beide + Begleitung, nur Begleitung
 - Erkennen: locker (1 Ton), mittel (Hälfte), streng (alle Töne; springt nie von selbst weiter, merkt Töne einer vorauseilenden Hand vor)
 - Klick in die Noten springt dorthin; Pfeiltasten, Bild↑/↓, Leertaste; linkes Pedal blättert um

@@ -95,7 +95,8 @@ The bar at the top, from left to right:
 | Title, bar | the open piece and the current bar (measure) |
 | **Hand** | which hand (or part) you play yourself |
 | **Detect** | how complete a chord must be: loose, medium, strict |
-| **Page turn** | turn at the last or the second-to-last line |
+| **Page turn** | half page, or turn at the last or the second-to-last line |
+| **Fingering** | show or hide printed fingerings |
 | **Follow** | following on/off |
 | **▶**, tempo slider, **Playback**, **Sound** | start/stop playback, base tempo, what is played, where it sounds |
 | **−** / **+** | smaller / larger notation |
@@ -108,7 +109,7 @@ The bar at the top, from left to right:
 
 At the bottom, **Played:** lists the notes you played last. On the right there is a status line (for example tempo, dynamics and pedal during playback), and the **Log** checkbox for troubleshooting.
 
-**Narrow window:** if the window is too narrow for the whole toolbar, the settings **Hand**, **Detect**, **Page turn**, **Playback** and **Sound** move into a menu behind the **⚙** button (tooltip "Settings"). Click **⚙** to open it. In a wide window or in full screen they are shown directly in the toolbar again.
+**Narrow window:** if the window is too narrow for the whole toolbar, the settings **Hand**, **Detect**, **Page turn**, **Fingering**, **Playback** and **Sound** move into a menu behind the **⚙** button (tooltip "Settings"). Click **⚙** to open it. In a wide window or in full screen they are shown directly in the toolbar again.
 
 ---
 
@@ -212,7 +213,7 @@ The bottom of the library shows whether MuseScore was found. Notenpult looks in 
 
 ### Settings
 
-The settings are in the toolbar at the top. In a narrow window, **Hand**, **Detect**, **Page turn**, **Playback** and **Sound** are in the menu behind **⚙** instead.
+The settings are in the toolbar at the top. In a narrow window, **Hand**, **Detect**, **Page turn**, **Fingering**, **Playback** and **Sound** are in the menu behind **⚙** instead.
 
 **Hand** – what you play yourself. The marker only waits for these notes:
 
@@ -227,7 +228,12 @@ Options the piece does not have are greyed out.
 - **medium (half):** half of the notes are enough.
 - **strict (all):** the marker always waits until every note at its position has been played and never moves on by itself. If one hand runs ahead, Notenpult remembers its notes in advance. Striking the same note again does not count twice.
 
-**Page turn** – "at the last line" or "at the second-to-last line" (one line earlier, if you like to read ahead).
+**Page turn** – three options:
+- **Half page** (default): when you reach the last visible line, it stays where it is. The lines that follow appear at the top, over the lines you have already played, separated by a blue line. You can read ahead and nothing jumps. When the cursor gets there, the page moves on seamlessly. If there is no room for a whole line above the current one, Notenpult turns as with "at the last line". Click the inserted lines to hide them.
+- **At the last line**: as soon as you start the last visible line, it moves to the top.
+- **At the second-to-last line**: the same, one line earlier. The difference only shows when at least three lines of music fit on the screen.
+
+**Fingering** – show or hide printed fingerings in the score. The keyboard (🎹) still shows the fingers.
 
 **Follow** – when switched off, the marker stays put and you turn pages by hand.
 
@@ -352,7 +358,7 @@ On an English (QWERTY) keyboard:
 
 ### Pages turn too early or too late
 
-- Set **Page turn** to "at the second-to-last line" for earlier turns.
+- Set **Page turn** to "half page" (default) to see what comes next while you are still on the last line.
 - Use **−** / **+** to change the notation size, so more or fewer lines fit on the screen.
 
 ### A piece looks wrong or will not open
