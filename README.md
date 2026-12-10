@@ -50,6 +50,8 @@ Notenpult is not signed with a paid developer certificate. Windows and macOS wil
 
 ### License and cost
 
+Notenpult is written by David Bachmann. © 2026 David Bachmann.
+
 Notenpult is freeware: free of charge for private use and for use in lessons and schools. You may pass on the unmodified installer. Selling it is not allowed. Details: [LICENSE.md](LICENSE.md).
 
 This repository contains only documentation and the installers, not the source code.
@@ -101,6 +103,8 @@ Notenpult ist nicht mit einem kostenpflichtigen Entwicklerzertifikat signiert. W
 - Fehler gefunden? [Hier melden](../../issues/new?template=bug_report.md)
 
 ### Lizenz und Kosten
+
+Notenpult ist von David Bachmann. © 2026 David Bachmann.
 
 Notenpult ist Freeware: kostenlos für die private Nutzung und für den Einsatz in Unterricht und Schule. Den unveränderten Installer darfst du weitergeben, verkaufen darfst du ihn nicht. Einzelheiten: [LICENSE.md](LICENSE.md).
 

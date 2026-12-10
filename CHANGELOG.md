@@ -7,6 +7,10 @@
 <a id="english"></a>
 ## English
 
+### 1.1.1 – December 2026
+
+- Help (**?**) now ends with **About Notenpult**: version, author, copyright, license and website. On the Mac also under Notenpult → About Notenpult.
+
 ### 1.1.0 – December 2026
 
 - **Book view** (📖 or B): two pages side by side, like an open music book. The page with the cursor stays put; the next page is always shown beside it, so you can read ahead without anything jumping.
@@ -52,6 +56,10 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 
 <a id="deutsch"></a>
 ## Deutsch
+
+### 1.1.1 – Dezember 2026
+
+- Die Hilfe (**?**) endet jetzt mit **Über Notenpult**: Version, Autor, Copyright, Lizenz und Website. Auf dem Mac auch unter Notenpult → Über Notenpult.
 
 ### 1.1.0 – Dezember 2026
 
