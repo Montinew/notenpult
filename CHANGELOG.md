@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-### 1.1.0 – Dezember 2026
+### 1.1.0 – December 2026
 
 - **Book view** (📖 or B): two pages side by side, like an open music book. The page with the cursor stays put; the next page is always shown beside it, so you can read ahead without anything jumping.
 
@@ -53,7 +53,7 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 <a id="deutsch"></a>
 ## Deutsch
 
-### 1.1.0 – December 2026
+### 1.1.0 – Dezember 2026
 
 - **Buchansicht** (📖 oder B): zwei Seiten nebeneinander wie ein aufgeschlagenes Notenheft. Die Seite mit der Markierung bleibt stehen, daneben liegt immer schon die folgende, so dass du vorauslesen kannst, ohne dass etwas springt.
 
