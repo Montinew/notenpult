@@ -103,7 +103,7 @@ The bar at the top, from left to right:
 | **−** / **+** | smaller / larger notation |
 | **🎹** | keyboard with fingerings |
 | **⌨** | test keyboard (computer keyboard as a piano) |
-| **📡** | two devices: a tablet or second computer shows the next page |
+| **📡** | more devices: a tablet or second computer shows the next page; optionally a browser is the main device |
 | **📖** | book view: two pages side by side (also <kbd>B</kbd>) |
 | **⛶** | full screen (also <kbd>F11</kbd>) |
 | **⚙** | settings menu (only in a narrow window, see below) |
@@ -292,6 +292,18 @@ Notenpult creates the certificate itself on your computer. It is only good for a
 - Without the code in the address, nobody can get at your scores. **📡 → Create new code** invalidates old addresses. If you do not need the feature, switch **Allow more devices** off again.
 
 **E-readers and older devices:** if the browser is too old for Notenpult, for example on an e-book reader such as the tolino, a simple picture page opens automatically. It shows the next page as an image, without the cursor, and updates it by itself when the page turns. Tap the right half of the image to turn forward, the left half to turn back. You can also open the simple page directly: in the address, replace `/?k=` with `/bild?k=`. Set a long standby time on the e-reader, or it will go to sleep while you play.
+
+### Three devices: Notenpult as a server only
+
+The computer running Notenpult does not have to stand at the piano. In **Server only** mode it just provides the scores, and two browsers form the music book: the **main device** with the piano and the **next page**. The devices’ operating system does not matter, as long as the browser can do everything.
+
+1. In Notenpult, open **📡** and under **Mode** choose “Server only – the main device is a browser (three devices)”. The window now shows two QR codes and the connected devices. In this mode the computer does not go to sleep.
+2. Connect the digital piano via USB to the device that is to be the main device (tablet, laptop). Scan the **Main device** code there.
+3. Scan the **Next page** code on the second device.
+
+The main device needs a browser with **Web MIDI**: Chrome or Edge on Android, Windows, macOS or Linux. Web MIDI is only available over the **secure connection**, so set that up on the main device first (see above). The first time, Chrome asks whether the page may use MIDI devices: allow it. If you denied or dismissed the question, tap the icon at the left of the address bar → Permissions → **MIDI devices** → Allow, then reload the page. Safari on iPhone and iPad cannot do MIDI. On the iPad it works with a browser app that adds Web MIDI (for example “Web MIDI Browser”).
+
+The main device has everything the app has: following, playback through the digital piano, tempo, keyboard and the computer’s library. A device can also become the main device later under **📡** (“Use this device as the main device”); the previous one then shows the next page. To play at the computer yourself again, switch **📡 → Mode** back to “This computer is the main device”.
 
 ---
 

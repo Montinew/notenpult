@@ -7,6 +7,11 @@
 <a id="english"></a>
 ## English
 
+### 1.3.0 – December 2026
+
+- **Three devices** (📡 → Mode “Server only”): Notenpult only provides the scores; a browser with Web MIDI (Chrome/Edge on Android, Windows, macOS, Linux; iPad with a Web MIDI browser app) is the main device with the piano – following, playback, library – and another browser shows the next page. The computer window shows the QR codes and the connected devices and keeps the computer from sleeping.
+- A device can become the main device later; the previous one then shows the next page.
+
 ### 1.2.0 – December 2026
 
 - **Two devices** (📡): a tablet, iPad or second laptop on the same Wi-Fi shows the next page in its browser; together with the computer it forms an open music book. Scan the QR code, nothing to install. The cursor moves across both devices; tapping into the score on the second device moves it there. Access only with the code in the address; off by default.
@@ -64,6 +69,11 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 
 <a id="deutsch"></a>
 ## Deutsch
+
+### 1.3.0 – Dezember 2026
+
+- **Drei Geräte** (📡 → Betrieb „Nur Server“): Notenpult liefert nur die Noten; ein Browser mit Web-MIDI (Chrome/Edge auf Android, Windows, macOS, Linux; iPad mit einer Web-MIDI-Browser-App) ist das Hauptgerät mit Klavier – Mitverfolgen, Vorspielen, Bibliothek –, ein weiterer Browser zeigt die Folgeseite. Das Fenster am Computer zeigt die QR-Codes und die verbundenen Geräte und hält den Computer wach.
+- Ein Gerät kann nachträglich Hauptgerät werden; das bisherige zeigt dann die Folgeseite.
 
 ### 1.2.0 – Dezember 2026
 

@@ -103,7 +103,7 @@ In der Leiste oben, von links nach rechts:
 | **−** / **+** | Noten kleiner / größer |
 | **🎹** | Klaviatur mit Fingersätzen |
 | **⌨** | Testtastatur (Computertastatur als Klavier) |
-| **📡** | Zwei Geräte: ein Tablet oder zweiter Computer zeigt die Folgeseite |
+| **📡** | Weitere Geräte: ein Tablet oder zweiter Computer zeigt die Folgeseite; auf Wunsch ist ein Browser das Hauptgerät |
 | **📖** | Buchansicht: zwei Seiten nebeneinander (auch <kbd>B</kbd>) |
 | **⛶** | Vollbild (auch <kbd>F11</kbd>) |
 | **⚙** | Einstellungsmenü (nur bei schmalem Fenster, siehe unten) |
@@ -292,6 +292,18 @@ Das Zertifikat erzeugt Notenpult selbst auf deinem Computer. Es taugt nur für A
 - Ohne den Code in der Adresse kommt niemand an deine Noten. Unter **📡 → Neuen Code erzeugen** machst du alte Adressen ungültig. Wenn du die Funktion nicht brauchst, schalte **Weitere Geräte erlauben** wieder aus.
 
 **E-Reader und ältere Geräte:** Ist der Browser zu alt für Notenpult, zum Beispiel auf einem E-Book-Reader wie dem tolino, öffnet sich automatisch eine einfache Bildseite. Dort zeigt Notenpult die Folgeseite als Bild, ohne Markierung, und aktualisiert es von selbst, wenn umgeblättert wird. Ein Tipp auf die rechte Bildhälfte blättert weiter, auf die linke zurück. Du kannst die einfache Seite auch direkt aufrufen: Ersetze in der Adresse `/?k=` durch `/bild?k=`. Stell am E-Reader eine lange Zeit bis zum Ruhezustand ein, sonst schläft er beim Spielen ein.
+
+### Drei Geräte: Notenpult nur als Server
+
+Der Computer mit Notenpult muss nicht am Klavier stehen. Im Betrieb **Nur Server** liefert er nur die Noten, und zwei Browser bilden das Notenbuch: das **Hauptgerät** mit dem Klavier und die **Folgeseite**. Welches Betriebssystem die Geräte haben, spielt keine Rolle, solange der Browser alles kann.
+
+1. In Notenpult unter **📡** bei **Betrieb** „Nur Server – Hauptgerät ist ein Browser (drei Geräte)“ wählen. Das Fenster zeigt jetzt zwei QR-Codes und die verbundenen Geräte. Der Computer geht in diesem Betrieb nicht in den Ruhezustand.
+2. Das E-Piano per USB an das Gerät anschließen, das Hauptgerät werden soll (Tablet, Laptop). Dort den Code **Hauptgerät** scannen.
+3. Auf dem zweiten Gerät den Code **Folgeseite** scannen.
+
+Das Hauptgerät braucht einen Browser mit **Web-MIDI**: Chrome oder Edge auf Android, Windows, macOS oder Linux. Web-MIDI gibt es nur über die **sichere Verbindung**. Richte sie deshalb auf dem Hauptgerät zuerst ein (siehe oben). Beim ersten Öffnen fragt Chrome, ob die Seite MIDI-Geräte verwenden darf: erlauben. Wurde die Frage abgelehnt oder weggetippt, links in der Adressleiste auf das Symbol tippen → Berechtigungen → **MIDI-Geräte** → Zulassen, dann die Seite neu laden. Safari auf iPhone und iPad kann kein MIDI. Auf dem iPad geht es mit einer Browser-App, die Web-MIDI nachrüstet (zum Beispiel „Web MIDI Browser“).
+
+Auf dem Hauptgerät gibt es alles wie in der App: Mitverfolgen, Vorspielen über das E-Piano, Tempo, Klaviatur und die Bibliothek des Computers. Ein Gerät kann unter **📡** auch nachträglich zum Hauptgerät werden („Dieses Gerät als Hauptgerät“). Das bisherige zeigt dann die Folgeseite. Um wieder selbst am Computer zu spielen, stellst du unter **📡 → Betrieb** zurück auf „Dieser Computer ist das Hauptgerät“.
 
 ---
 
