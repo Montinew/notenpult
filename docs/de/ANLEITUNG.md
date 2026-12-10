@@ -102,6 +102,7 @@ In der Leiste oben, von links nach rechts:
 | **−** / **+** | Noten kleiner / größer |
 | **🎹** | Klaviatur mit Fingersätzen |
 | **⌨** | Testtastatur (Computertastatur als Klavier) |
+| **📖** | Buchansicht: zwei Seiten nebeneinander (auch <kbd>B</kbd>) |
 | **⛶** | Vollbild (auch <kbd>F11</kbd>) |
 | **⚙** | Einstellungsmenü (nur bei schmalem Fenster, siehe unten) |
 | **?** | Hilfe, Sprachumschaltung, Version, Lizenzen, Log-Ordner |
@@ -245,6 +246,15 @@ Notenpult merkt sich diese Einstellungen.
 - **Linkes Pedal** (Soft/Una corda) am E-Piano: eine Seite weiter, sofern dein Piano dieses Pedal per MIDI sendet
 - **−** / **+** ändert die Notengröße; damit bestimmst du, wie viele Zeilen auf den Bildschirm passen
 
+### Buchansicht
+
+Mit **📖** (oder <kbd>B</kbd>) zeigt Notenpult zwei Seiten nebeneinander, wie ein aufgeschlagenes Notenheft. Das lohnt sich auf breiten Bildschirmen und im Vollbild.
+
+- Die Seite mit der Markierung bleibt stehen, daneben liegt immer schon die folgende Seite.
+- Fängst du die rechte Seite an, wechselt die linke auf die übernächste Seite. Du kannst also jederzeit vorauslesen, und die Seite, die du gerade spielst, springt nie.
+- Ein Klick auf die Nachbarseite setzt die Markierung an ihren Anfang. <kbd>Bild↓</kbd>/<kbd>Bild↑</kbd>, Leertaste, Mausrad und linkes Pedal blättern seitenweise.
+- Die Einstellung **Blättern** gilt in der Buchansicht nicht. **−** / **+** bestimmt, wie viele Zeilen auf eine Seite passen.
+
 ---
 
 ## Vorspielen
@@ -314,6 +324,7 @@ Auf einer deutschen Tastatur (QWERTZ):
 | <kbd>P</kbd> | Vorspielen / Stopp |
 | <kbd>K</kbd> | Klaviatur ein/aus |
 | <kbd>T</kbd> | Testtastatur ein |
+| <kbd>B</kbd> | Buchansicht ein/aus |
 | <kbd>→</kbd> / <kbd>←</kbd> | Markierung einen Schritt vor/zurück |
 | <kbd>Pos1</kbd> | zum Anfang |
 | <kbd>Bild↓</kbd> / <kbd>Leertaste</kbd> | eine Seite weiter |

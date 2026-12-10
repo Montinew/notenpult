@@ -102,6 +102,7 @@ The bar at the top, from left to right:
 | **−** / **+** | smaller / larger notation |
 | **🎹** | keyboard with fingerings |
 | **⌨** | test keyboard (computer keyboard as a piano) |
+| **📖** | book view: two pages side by side (also <kbd>B</kbd>) |
 | **⛶** | full screen (also <kbd>F11</kbd>) |
 | **⚙** | settings menu (only in a narrow window, see below) |
 | **?** | help, language switch, version, licenses, log folder |
@@ -245,6 +246,15 @@ Notenpult remembers these settings.
 - **Left pedal** (soft/una corda) on the digital piano: next page, if your piano sends this pedal over MIDI
 - **−** / **+** changes the notation size, and with it how many lines fit on the screen
 
+### Book view
+
+With **📖** (or <kbd>B</kbd>) Notenpult shows two pages side by side, like an open music book. This is worthwhile on wide screens and in full screen.
+
+- The page with the cursor stays where it is, and the next page is always shown beside it.
+- When you start the right page, the left one changes to the page after. You can always read ahead, and the page you are playing never jumps.
+- Clicking the other page moves the cursor to its beginning. <kbd>Page Down</kbd>/<kbd>Page Up</kbd>, Space, the mouse wheel and the left pedal turn page by page.
+- The **Page turn** setting does not apply in book view. **−** / **+** decides how many lines fit on a page.
+
 ---
 
 ## Playback
@@ -314,6 +324,7 @@ On an English (QWERTY) keyboard:
 | <kbd>P</kbd> | play / stop |
 | <kbd>K</kbd> | keyboard on/off |
 | <kbd>T</kbd> | test keyboard on |
+| <kbd>B</kbd> | book view on/off |
 | <kbd>→</kbd> / <kbd>←</kbd> | marker one step forward/back |
 | <kbd>Home</kbd> | go to the beginning |
 | <kbd>Page Down</kbd> / <kbd>Space</kbd> | next page |
