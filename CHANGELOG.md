@@ -7,6 +7,14 @@
 <a id="english"></a>
 ## English
 
+### 1.2.0 – December 2026
+
+- **Two devices** (📡): a tablet, iPad or second laptop on the same Wi-Fi shows the next page in its browser; together with the computer it forms an open music book. Scan the QR code, nothing to install. The cursor moves across both devices; tapping into the score on the second device moves it there. Access only with the code in the address; off by default.
+- E-readers and other devices with an old browser (e.g. tolino) get a simple picture page: the next page as an image, without the cursor; tap right/left to turn.
+- The screen stays on while a piece is open – the keys of the digital piano do not count as input for the system.
+- Secure connection (HTTPS) for the second device with Notenpult’s own certificate, set up once from the device: then the second device stays awake as well (tap ☀ Keep screen on).
+- Fixed: the app sometimes did not detect the digital piano at startup.
+
 ### 1.1.1 – December 2026
 
 - Help (**?**) now ends with **About Notenpult**: version, author, copyright, license and website. On the Mac also under Notenpult → About Notenpult.
@@ -56,6 +64,14 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 
 <a id="deutsch"></a>
 ## Deutsch
+
+### 1.2.0 – Dezember 2026
+
+- **Zwei Geräte** (📡): Ein Tablet, iPad oder zweiter Laptop im selben WLAN zeigt im Browser die Folgeseite; zusammen mit dem Computer ergibt das ein aufgeschlagenes Notenbuch. QR-Code scannen, nichts installieren. Die Markierung läuft über beide Geräte, ein Tipp in die Noten auf dem zweiten Gerät setzt sie dorthin. Zugang nur mit dem Code in der Adresse; standardmäßig aus.
+- E-Reader und andere Geräte mit altem Browser (z. B. tolino) bekommen eine einfache Bildseite: die Folgeseite als Bild, ohne Markierung; Tipp rechts/links blättert.
+- Der Bildschirm bleibt an, solange ein Stück offen ist – Tasten am E-Piano zählen für das System nicht als Eingabe.
+- Sichere Verbindung (HTTPS) für das zweite Gerät mit eigenem Zertifikat von Notenpult, einmal vom Gerät aus eingerichtet: Dann bleibt auch das zweite Gerät wach (☀ Bildschirm anlassen antippen).
+- Behoben: Die App erkannte das E-Piano beim Start manchmal nicht.
 
 ### 1.1.1 – Dezember 2026
 

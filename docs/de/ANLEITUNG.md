@@ -13,13 +13,14 @@ Notenpult zeigt deine Klaviernoten am Computer an, hört über ein angeschlossen
 5. [Noten hinzufügen](#noten-hinzufügen)
 6. [Bibliothek und Kategorien](#bibliothek-und-kategorien)
 7. [Mitverfolgen und Umblättern](#mitverfolgen-und-umblättern)
-8. [Vorspielen](#vorspielen)
-9. [Klaviatur und Fingersätze](#klaviatur-und-fingersätze)
-10. [Testtastatur (ohne E-Piano)](#testtastatur-ohne-e-piano)
-11. [Tastenkürzel](#tastenkürzel)
-12. [Fehlerbehebung](#fehlerbehebung)
-13. [Deinstallation](#deinstallation)
-14. [Datenschutz](#datenschutz)
+8. [Zwei Geräte](#zwei-geräte)
+9. [Vorspielen](#vorspielen)
+10. [Klaviatur und Fingersätze](#klaviatur-und-fingersätze)
+11. [Testtastatur (ohne E-Piano)](#testtastatur-ohne-e-piano)
+12. [Tastenkürzel](#tastenkürzel)
+13. [Fehlerbehebung](#fehlerbehebung)
+14. [Deinstallation](#deinstallation)
+15. [Datenschutz](#datenschutz)
 
 ---
 
@@ -102,6 +103,7 @@ In der Leiste oben, von links nach rechts:
 | **−** / **+** | Noten kleiner / größer |
 | **🎹** | Klaviatur mit Fingersätzen |
 | **⌨** | Testtastatur (Computertastatur als Klavier) |
+| **📡** | Zwei Geräte: ein Tablet oder zweiter Computer zeigt die Folgeseite |
 | **📖** | Buchansicht: zwei Seiten nebeneinander (auch <kbd>B</kbd>) |
 | **⛶** | Vollbild (auch <kbd>F11</kbd>) |
 | **⚙** | Einstellungsmenü (nur bei schmalem Fenster, siehe unten) |
@@ -257,6 +259,42 @@ Mit **📖** (oder <kbd>B</kbd>) zeigt Notenpult zwei Seiten nebeneinander, wie 
 
 ---
 
+## Zwei Geräte
+
+Statt zwei Seiten auf einen Bildschirm zu quetschen, kannst du ein zweites Gerät danebenstellen: ein Tablet, ein iPad oder einen zweiten Laptop. Zusammen bilden beide ein aufgeschlagenes Notenbuch. Auf dem zweiten Gerät musst du nichts installieren, ein Webbrowser genügt.
+
+So richtest du es ein:
+
+1. Beide Geräte müssen im **selben WLAN** sein.
+2. In Notenpult auf **📡** klicken und **Weitere Geräte erlauben** einschalten.
+3. Beim ersten Mal fragt die Firewall, ob Notenpult im Netzwerk erreichbar sein darf. Erlaube es für **private Netzwerke**. Auf dem Mac kommt die Frage, ob Notenpult eingehende Verbindungen annehmen darf: **Erlauben**.
+4. Auf dem zweiten Gerät die Kamera auf den QR-Code richten oder die angezeigte Adresse im Browser öffnen.
+5. Wähle in Notenpult, ob dieser Computer die **linke** oder die **rechte** Seite zeigt. Das andere Gerät zeigt automatisch die andere.
+
+So funktioniert es:
+
+- Das E-Piano bleibt am Computer mit Notenpult. Dort wird mitverfolgt, vorgespielt und eingestellt.
+- Wie in der Buchansicht bleibt die Seite mit der Markierung stehen, und auf dem anderen Gerät liegt schon die folgende. Die Markierung läuft über beide Geräte.
+- Ein Tipp in die Noten auf dem zweiten Gerät setzt die Markierung dorthin. Über **☰ Noten** kannst du auch dort ein Stück öffnen, es öffnet sich dann auf beiden Geräten.
+- Beide Geräte verwenden dieselben Zeilenumbrüche. Auf einem schmaleren Gerät erscheinen die Noten deshalb kleiner. Mit **−** / **+** am Computer stellst du die Größe für beide ein.
+- Jedes Gerät nutzt seine volle Bildschirmhöhe. Am besten schaltest du auf beiden das Vollbild ein (**⛶**).
+- Den Bildschirm des Computers hält Notenpult wach, solange ein Stück offen ist. Das zweite Gerät hält Notenpult nur über eine **sichere Verbindung (HTTPS)** wach – so verlangen es die Browser. Dafür richtest du das Gerät einmal ein (siehe unten). Ohne diese Einrichtung stellst du auf iPhone und iPad unter Einstellungen → Anzeige & Helligkeit → Automatische Sperre eine längere Zeit ein.
+
+**Sichere Verbindung einrichten (damit das zweite Gerät wach bleibt):**
+
+1. In Notenpult unter **📡** auf **„iPhone/iPad soll wach bleiben? Sichere Verbindung (HTTPS)“** tippen.
+2. Den kleineren QR-Code mit dem iPhone oder iPad scannen und die Seite in **Safari** öffnen. In Chrome lässt sich das Zertifikat auf dem iPhone nicht installieren.
+3. Den Schritten auf der Seite folgen: Zertifikat laden, in den Einstellungen installieren, unter Allgemein → Info → Zertifikatsvertrauenseinstellungen einschalten und dann **Sicher verbinden**.
+4. Danach genügt der normale QR-Code: Das Gerät wechselt von selbst zur sicheren Adresse (Port 8767).
+5. Safari erlaubt das Wachhalten nur nach einem Tipp. Tippe deshalb unten auf **☀ Bildschirm anlassen**. Der Knopf verschwindet, sobald es klappt. Er erscheint wieder, wenn Safari zwischendurch im Hintergrund war.
+
+Das Zertifikat erzeugt Notenpult selbst auf deinem Computer. Es taugt nur für Adressen im Heimnetz (192.168.…, 10.…, 172.16–31.…, *.local), nicht für Websites im Internet. Entfernen kannst du es jederzeit unter Einstellungen → Allgemein → VPN und Geräteverwaltung. Auf Android geht es genauso; die Einrichtungsseite nennt dort die passenden Menüpunkte.
+- Ohne den Code in der Adresse kommt niemand an deine Noten. Unter **📡 → Neuen Code erzeugen** machst du alte Adressen ungültig. Wenn du die Funktion nicht brauchst, schalte **Weitere Geräte erlauben** wieder aus.
+
+**E-Reader und ältere Geräte:** Ist der Browser zu alt für Notenpult, zum Beispiel auf einem E-Book-Reader wie dem tolino, öffnet sich automatisch eine einfache Bildseite. Dort zeigt Notenpult die Folgeseite als Bild, ohne Markierung, und aktualisiert es von selbst, wenn umgeblättert wird. Ein Tipp auf die rechte Bildhälfte blättert weiter, auf die linke zurück. Du kannst die einfache Seite auch direkt aufrufen: Ersetze in der Adresse `/?k=` durch `/bild?k=`. Stell am E-Reader eine lange Zeit bis zum Ruhezustand ein, sonst schläft er beim Spielen ein.
+
+---
+
 ## Vorspielen
 
 ![Vorspielen](../img/playback.png)
@@ -340,6 +378,13 @@ Auf einer deutschen Tastatur (QWERTZ):
 
 ## Fehlerbehebung
 
+### Das zweite Gerät verbindet sich nicht
+
+- Sind beide Geräte im selben WLAN? Gäste-WLANs trennen die Geräte oft voneinander.
+- Die Firewall muss Notenpult erlauben. Unter Windows: Einstellungen → Datenschutz und Sicherheit → Windows-Sicherheit → Firewall- und Netzwerkschutz → „Zugriff von App durch Firewall zulassen“ → Notenpult für **Privat** anhaken.
+- Zeigt Notenpult mehrere Adressen (zum Beispiel wegen VPN), probiere die anderen aus.
+- „Port 8766 ist schon belegt“: Läuft Notenpult zweimal? Dann das andere Fenster schließen. Die sichere Verbindung nutzt zusätzlich Port 8767.
+
 ### Der Punkt oben rechts bleibt grau / „kein MIDI-Gerät“
 
 - Ist das Piano eingeschaltet und mit dem **USB-Anschluss** (nicht mit einem Kopfhörer- oder Audioausgang) verbunden?
@@ -421,5 +466,6 @@ Hänge diese Datei an deine [Fehlermeldung](../../../../issues/new?template=bug_
 - Nur wenn du auf einen Link klickst (zum Beispiel „Herunterladen“ für MuseScore), öffnet sich die Seite in deinem Webbrowser.
 - Notenpult greift auf MIDI-Geräte zu, um dein Spiel mitzuverfolgen und vorzuspielen. Die MIDI-Daten werden nur im Programm verarbeitet und nur dann in eine Datei geschrieben, wenn du das Log einschaltest.
 - Für `.mscz`-Dateien startet Notenpult das auf deinem Computer installierte MuseScore im Hintergrund, um die Datei umzuwandeln.
+- Nur wenn du **📡 Weitere Geräte erlauben** einschaltest, ist Notenpult in deinem lokalen Netzwerk erreichbar, und auch dann nur mit dem Code aus der angezeigten Adresse. Das zweite Gerät sieht deine Notenliste und die Noten, sonst nichts. Nichts davon geht ins Internet. Für die sichere Verbindung erzeugt Notenpult ein eigenes Zertifikat auf deinem Computer; es gilt nur für Adressen im Heimnetz.
 
 Neue Versionen findest du auf der Seite [Releases](../../../../releases).

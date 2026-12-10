@@ -13,13 +13,14 @@ Notenpult ("music stand" in German) shows your piano sheet music on the computer
 5. [Adding scores](#adding-scores)
 6. [Library and categories](#library-and-categories)
 7. [Following and page turning](#following-and-page-turning)
-8. [Playback](#playback)
-9. [Keyboard and fingerings](#keyboard-and-fingerings)
-10. [Test keyboard (without a piano)](#test-keyboard-without-a-piano)
-11. [Keyboard shortcuts](#keyboard-shortcuts)
-12. [Troubleshooting](#troubleshooting)
-13. [Uninstalling](#uninstalling)
-14. [Privacy](#privacy)
+8. [Two devices](#two-devices)
+9. [Playback](#playback)
+10. [Keyboard and fingerings](#keyboard-and-fingerings)
+11. [Test keyboard (without a piano)](#test-keyboard-without-a-piano)
+12. [Keyboard shortcuts](#keyboard-shortcuts)
+13. [Troubleshooting](#troubleshooting)
+14. [Uninstalling](#uninstalling)
+15. [Privacy](#privacy)
 
 ---
 
@@ -102,6 +103,7 @@ The bar at the top, from left to right:
 | **−** / **+** | smaller / larger notation |
 | **🎹** | keyboard with fingerings |
 | **⌨** | test keyboard (computer keyboard as a piano) |
+| **📡** | two devices: a tablet or second computer shows the next page |
 | **📖** | book view: two pages side by side (also <kbd>B</kbd>) |
 | **⛶** | full screen (also <kbd>F11</kbd>) |
 | **⚙** | settings menu (only in a narrow window, see below) |
@@ -257,6 +259,42 @@ With **📖** (or <kbd>B</kbd>) Notenpult shows two pages side by side, like an 
 
 ---
 
+## Two devices
+
+Instead of squeezing two pages onto one screen, you can put a second device next to it: a tablet, an iPad or a second laptop. Together they form an open music book. Nothing needs to be installed on the second device; a web browser is enough.
+
+Setting it up:
+
+1. Both devices must be on the **same Wi-Fi**.
+2. In Notenpult, click **📡** and switch on **Allow more devices**.
+3. The first time, the firewall asks whether Notenpult may be reached on the network. Allow it for **private networks**. On the Mac you are asked whether Notenpult may accept incoming connections: **Allow**.
+4. On the second device, point the camera at the QR code or open the address shown in a browser.
+5. In Notenpult, choose whether this computer shows the **left** or the **right** page. The other device automatically shows the other one.
+
+How it works:
+
+- The digital piano stays connected to the computer running Notenpult. Following, playback and all settings happen there.
+- As in book view, the page with the cursor stays put and the next page is already waiting on the other device. The cursor moves across both devices.
+- Tapping into the score on the second device moves the cursor there. You can also open a piece via **☰ Scores** on the second device; it then opens on both.
+- Both devices use the same line breaks, so on a narrower device the music looks smaller. Use **−** / **+** on the computer to set the size for both.
+- Each device uses its full screen height. Ideally, switch both to full screen (**⛶**).
+- Notenpult keeps the computer's screen on while a piece is open. Browsers only let Notenpult keep the second device awake over a **secure connection (HTTPS)**, which you set up once (see below). Without it, set a longer time under Settings → Display & Brightness → Auto-Lock on iPhone and iPad.
+
+**Setting up the secure connection (so the second device stays awake):**
+
+1. In Notenpult, open **📡** and tap **“Keep iPhone/iPad awake? Secure connection (HTTPS)”**.
+2. Scan the smaller QR code with the iPhone or iPad and open the page in **Safari**. On the iPhone, Chrome cannot install the certificate.
+3. Follow the steps on the page: download the certificate, install it in Settings, switch it on under General → About → Certificate Trust Settings, then tap **Connect securely**.
+4. Afterwards the normal QR code is enough: the device switches to the secure address (port 8767) by itself.
+5. Safari only allows keeping the screen on after a tap. So tap **☀ Keep screen on** at the bottom. The button disappears once it works and comes back if Safari was in the background in between.
+
+Notenpult creates the certificate itself on your computer. It is only good for addresses on your home network (192.168.…, 10.…, 172.16–31.…, *.local), not for websites on the internet. You can remove it at any time under Settings → General → VPN & Device Management. On Android it works the same way; the setup page names the right menu items there.
+- Without the code in the address, nobody can get at your scores. **📡 → Create new code** invalidates old addresses. If you do not need the feature, switch **Allow more devices** off again.
+
+**E-readers and older devices:** if the browser is too old for Notenpult, for example on an e-book reader such as the tolino, a simple picture page opens automatically. It shows the next page as an image, without the cursor, and updates it by itself when the page turns. Tap the right half of the image to turn forward, the left half to turn back. You can also open the simple page directly: in the address, replace `/?k=` with `/bild?k=`. Set a long standby time on the e-reader, or it will go to sleep while you play.
+
+---
+
 ## Playback
 
 ![Playback](../img/en/playback.png)
@@ -340,6 +378,13 @@ On an English (QWERTY) keyboard:
 
 ## Troubleshooting
 
+### The second device does not connect
+
+- Are both devices on the same Wi-Fi? Guest networks often keep devices apart.
+- The firewall must allow Notenpult. On Windows: Settings → Privacy & security → Windows Security → Firewall & network protection → "Allow an app through firewall" → tick Notenpult for **Private**.
+- If Notenpult shows several addresses (for example because of a VPN), try the others.
+- "Port 8766 is already in use": is Notenpult running twice? Then close the other window. The secure connection also uses port 8767.
+
 ### The dot at the top right stays grey / "no MIDI device"
 
 - Is the piano switched on and connected via its **USB port** (not a headphone or audio output)?
@@ -421,5 +466,6 @@ Drag **Notenpult** from the Applications folder to the Trash.
 - Only when you click a link (for example "Download" for MuseScore) does the page open in your web browser.
 - Notenpult accesses MIDI devices to follow your playing and for playback. MIDI data is processed only inside the program and written to a file only if you switch on the log.
 - For `.mscz` files, Notenpult runs the MuseScore installed on your computer in the background to convert the file.
+- Only when you switch on **📡 Allow more devices** can Notenpult be reached on your local network, and even then only with the code from the address shown. The second device sees your list of scores and the scores themselves, nothing else. None of this goes to the internet. For the secure connection Notenpult creates its own certificate on your computer; it is only valid for addresses on your home network.
 
 New versions are published on the [Releases](../../../../releases) page.

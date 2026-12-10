@@ -16,6 +16,7 @@ Notenpult is a free music stand app for piano players on Windows and macOS. It s
 - **Shows sheet music**: MusicXML files (`.musicxml`, `.mxl`) open directly. MuseScore files (`.mscz`) open if MuseScore is installed on the same computer.
 - **Follows your playing**: connect a digital piano by USB-MIDI and just start playing. A blue marker moves along with you, and the page turns when you reach the last visible line.
 - **Plays pieces back**: with dynamics, tempo changes, fermatas and pedal, through your digital piano or the computer's speakers. You can play one hand and let Notenpult play the other.
+- **Book view and two devices**: two pages side by side, or a tablet next to the computer showing the next page, like an open music book. The second device only needs a browser.
 - **Keyboard with fingerings**: shows the notes at the marker on a keyboard, with the printed fingerings and suggested ones for notes that have none.
 - **English and German**: the language follows your system and can be switched in the help.
 - **Includes example pieces** in three levels (easy, intermediate, advanced), all public domain with arrangements made for Notenpult.
@@ -70,6 +71,7 @@ Notenpult ist ein kostenloses Notenpult für Klavierspielende, für Windows und 
 - **Noten anzeigen**: MusicXML-Dateien (`.musicxml`, `.mxl`) öffnet Notenpult direkt. MuseScore-Dateien (`.mscz`) gehen, wenn MuseScore auf demselben Computer installiert ist.
 - **Mitverfolgen und umblättern**: E-Piano per USB-MIDI anschließen und losspielen. Eine blaue Markierung läuft mit, und wenn du die letzte sichtbare Zeile erreichst, wird umgeblättert.
 - **Vorspielen**: mit Lautstärke, Tempowechseln, Fermaten und Pedal, über dein E-Piano oder die Lautsprecher des Computers. Du kannst eine Hand selbst spielen und die andere vorspielen lassen.
+- **Buchansicht und zwei Geräte**: zwei Seiten nebeneinander, oder ein Tablet neben dem Computer zeigt die Folgeseite, wie ein aufgeschlagenes Notenbuch. Auf dem zweiten Gerät genügt ein Browser.
 - **Klaviatur mit Fingersätzen**: zeigt die Töne an der Markierung auf einer Klaviatur, mit den gedruckten Fingersätzen und Vorschlägen für Töne ohne Fingersatz.
 - **Deutsch und Englisch**: Die Sprache richtet sich nach deinem System und lässt sich in der Hilfe umschalten.
 - **Beispielstücke** in drei Schwierigkeitsstufen (leicht, mittel, fortgeschritten), alle gemeinfrei und eigens für Notenpult gesetzt.
