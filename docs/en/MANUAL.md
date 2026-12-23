@@ -98,6 +98,7 @@ The bar at the top, from left to right:
 | **Detect** | how complete a chord must be: loose, medium, strict |
 | **Page turn** | half page, or turn at the last or the second-to-last line |
 | **Fingering** | show or hide printed fingerings |
+| **View** | light (black notes on cream) or dark (cream notes on black) |
 | **Follow** | following on/off |
 | **▶**, tempo slider, **Playback**, **Sound** | start/stop playback, base tempo, what is played, where it sounds |
 | **−** / **+** | smaller / larger notation |
@@ -112,7 +113,7 @@ The bar at the top, from left to right:
 
 At the bottom, **Played:** lists the notes you played last. On the right there is a status line (for example tempo, dynamics and pedal during playback), and the **Log** checkbox for troubleshooting.
 
-**Narrow window:** if the window is too narrow for the whole toolbar, the settings **Hand**, **Detect**, **Page turn**, **Fingering**, **Playback** and **Sound** move into a menu behind the **⚙** button (tooltip "Settings"). Click **⚙** to open it. In a wide window or in full screen they are shown directly in the toolbar again.
+**Narrow window:** if the window is too narrow for the whole toolbar, the settings **Hand**, **Detect**, **Page turn**, **Fingering**, **View**, **Playback** and **Sound** move into a menu behind the **⚙** button (tooltip "Settings"). Click **⚙** to open it. In a wide window or in full screen they are shown directly in the toolbar again.
 
 ---
 
@@ -216,7 +217,7 @@ The bottom of the library shows whether MuseScore was found. Notenpult looks in 
 
 ### Settings
 
-The settings are in the toolbar at the top. In a narrow window, **Hand**, **Detect**, **Page turn**, **Fingering**, **Playback** and **Sound** are in the menu behind **⚙** instead.
+The settings are in the toolbar at the top. In a narrow window, **Hand**, **Detect**, **Page turn**, **Fingering**, **View**, **Playback** and **Sound** are in the menu behind **⚙** instead.
 
 **Hand** – what you play yourself. The marker only waits for these notes:
 
@@ -237,6 +238,8 @@ Options the piece does not have are greyed out.
 - **At the second-to-last line**: the same, one line earlier. The difference only shows when at least three lines of music fit on the screen.
 
 **Fingering** – show or hide printed fingerings in the score. The keyboard (🎹) still shows the fingers.
+
+**View** – *light*: black notes on a soft cream instead of glaring white. *dark*: cream notes on black, easy on the eyes in a dark room. With more devices (📡) you choose the view on the main device and all next pages follow it; the picture page for e-readers stays black on white or white on black. The dark mode of a tablet or browser no longer changes the score.
 
 **Follow** – when switched off, the marker stays put and you turn pages by hand.
 

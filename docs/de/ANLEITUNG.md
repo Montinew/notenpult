@@ -98,6 +98,7 @@ In der Leiste oben, von links nach rechts:
 | **Erkennen** | wie genau ein Akkord getroffen sein muss: locker, mittel, streng |
 | **Blättern** | Halbseite, bei der letzten oder bei der vorletzten Zeile umblättern |
 | **Fingersatz** | gedruckte Fingersätze anzeigen oder ausblenden |
+| **Ansicht** | hell (schwarze Noten auf Creme) oder dunkel (cremefarbene Noten auf Schwarz) |
 | **Folgen** | Mitverfolgen ein/aus |
 | **▶**, Tempo-Regler, **Vorspielen**, **Klang** | Wiedergabe starten/stoppen, Grundtempo, was erklingt, wo es erklingt |
 | **−** / **+** | Noten kleiner / größer |
@@ -112,7 +113,7 @@ In der Leiste oben, von links nach rechts:
 
 Unten in der Fußzeile siehst du unter **Gespielt:** die zuletzt gespielten Töne, rechts eine Statuszeile (zum Beispiel Tempo, Lautstärke und Pedal während des Vorspielens) und das Häkchen **Log** für die Fehlersuche.
 
-**Schmales Fenster:** Ist das Fenster zu schmal für die ganze Werkzeugleiste, wandern die Einstellungen **Hand**, **Erkennen**, **Blättern**, **Fingersatz**, **Vorspielen** und **Klang** in ein Menü hinter dem Knopf **⚙** (Tooltip „Einstellungen“). Ein Klick auf **⚙** öffnet es. Im breiten Fenster oder im Vollbild stehen sie wieder direkt in der Leiste.
+**Schmales Fenster:** Ist das Fenster zu schmal für die ganze Werkzeugleiste, wandern die Einstellungen **Hand**, **Erkennen**, **Blättern**, **Fingersatz**, **Ansicht**, **Vorspielen** und **Klang** in ein Menü hinter dem Knopf **⚙** (Tooltip „Einstellungen“). Ein Klick auf **⚙** öffnet es. Im breiten Fenster oder im Vollbild stehen sie wieder direkt in der Leiste.
 
 ---
 
@@ -216,7 +217,7 @@ Unten in der Bibliothek steht, ob MuseScore gefunden wurde. Notenpult sucht es a
 
 ### Einstellungen
 
-Die Einstellungen stehen oben in der Leiste. Bei schmalem Fenster findest du **Hand**, **Erkennen**, **Blättern**, **Fingersatz**, **Vorspielen** und **Klang** stattdessen im Menü hinter **⚙**.
+Die Einstellungen stehen oben in der Leiste. Bei schmalem Fenster findest du **Hand**, **Erkennen**, **Blättern**, **Fingersatz**, **Ansicht**, **Vorspielen** und **Klang** stattdessen im Menü hinter **⚙**.
 
 **Hand** – was du selbst spielst. Die Markierung wartet nur auf diese Töne:
 
@@ -237,6 +238,8 @@ Was es im Stück nicht gibt, ist ausgegraut.
 - **bei vorletzter Zeile**: dasselbe eine Zeile früher. Der Unterschied zeigt sich erst, wenn mindestens drei Notenzeilen auf den Bildschirm passen.
 
 **Fingersatz** – gedruckte Fingersätze in den Noten anzeigen oder ausblenden. Die Klaviatur (🎹) zeigt die Finger weiterhin.
+
+**Ansicht** – *hell*: schwarze Noten auf zartem Creme statt grellem Weiß. *dunkel*: cremefarbene Noten auf Schwarz, angenehm in dunklen Räumen. Mit weiteren Geräten (📡) wählst du die Ansicht am Hauptgerät, alle Folgeseiten übernehmen sie; die Bildseite für E-Reader bleibt schwarz-weiß bzw. weiß auf schwarz. Der Dunkelmodus des Tablets oder Browsers verändert die Noten nicht mehr.
 
 **Folgen** – ausgeschaltet bleibt die Markierung stehen, und du blätterst von Hand.
 

@@ -7,6 +7,11 @@
 <a id="english"></a>
 ## English
 
+### 1.3.1 – December 2026
+
+- **View** light/dark: light shows black notes on a soft cream instead of glaring white; dark shows cream notes on black. Chosen on the main device, all connected devices follow.
+- Fixed: with the dark mode of a tablet or browser (e.g. Galaxy Tab) the notes were black on black.
+
 ### 1.3.0 – December 2026
 
 - **Three devices** (📡 → Mode “Server only”): Notenpult only provides the scores; a browser with Web MIDI (Chrome/Edge on Android, Windows, macOS, Linux; iPad with a Web MIDI browser app) is the main device with the piano – following, playback, library – and another browser shows the next page. The computer window shows the QR codes and the connected devices and keeps the computer from sleeping.
@@ -69,6 +74,11 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 
 <a id="deutsch"></a>
 ## Deutsch
+
+### 1.3.1 – Dezember 2026
+
+- **Ansicht** hell/dunkel: hell zeigt schwarze Noten auf zartem Creme statt grellem Weiß, dunkel cremefarbene Noten auf Schwarz. Gewählt am Hauptgerät, alle verbundenen Geräte übernehmen sie.
+- Behoben: Im Dunkelmodus eines Tablets oder Browsers (z. B. Galaxy Tab) waren die Noten schwarz auf schwarz.
 
 ### 1.3.0 – Dezember 2026
 
