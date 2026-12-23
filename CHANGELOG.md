@@ -11,6 +11,7 @@
 
 - **View** light/dark: light shows black notes on a soft cream instead of glaring white; dark shows cream notes on black. Chosen on the main device, all connected devices follow.
 - Fixed: with the dark mode of a tablet or browser (e.g. Galaxy Tab) the notes were black on black.
+- The library now also shows scores in folder links inside the music folder (Windows junctions, symbolic links on Windows and macOS); links pointing back into themselves are skipped.
 
 ### 1.3.0 – December 2026
 
@@ -79,6 +80,7 @@ First public release for Windows 10/11 (x64) and macOS 12+ (Apple Silicon and In
 
 - **Ansicht** hell/dunkel: hell zeigt schwarze Noten auf zartem Creme statt grellem Weiß, dunkel cremefarbene Noten auf Schwarz. Gewählt am Hauptgerät, alle verbundenen Geräte übernehmen sie.
 - Behoben: Im Dunkelmodus eines Tablets oder Browsers (z. B. Galaxy Tab) waren die Noten schwarz auf schwarz.
+- Die Bibliothek zeigt jetzt auch Noten aus Ordner-Verknüpfungen im Notenordner (Junctions unter Windows, symbolische Links unter Windows und macOS); Verknüpfungen, die auf sich selbst zurückführen, werden übersprungen.
 
 ### 1.3.0 – Dezember 2026
 
